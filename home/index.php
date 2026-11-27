@@ -30,7 +30,7 @@ if ($qRes) {
 ?>
 
 <section class="hero">
-  <div class="eyebrow">✦ Small Batch · Slow  ✦</div>
+  <div class="eyebrow">✦ Small Batch · Slow Roasted ✦</div>
   <h1><span class="gold-highlight">Warm cups,</span> cozy corners.</h1>
   <p>All you need is love, or maybe freshly brewed coffee</p>
 
